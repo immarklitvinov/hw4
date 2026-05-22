@@ -2,3 +2,4 @@ docs
 train.pq
 test_users.csv
 items.pq
+submission*
